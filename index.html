@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yojana Dost — Bola, Tap Karun Bola</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">🌾</span>
+        <div>
+          <h1>Yojana Dost</h1>
+          <p class="subtitle">Marathi Voice-First Sarkari Yojana Madatnis</p>
+        </div>
+      </div>
+      <div class="lang-switch">
+        <label for="langSelect">Bhasha:</label>
+        <select id="langSelect" aria-label="Select voice language">
+          <option value="mr-IN" selected>Marathi (मराठी)</option>
+          <option value="hi-IN">Hindi / Hinglish</option>
+          <option value="en-IN">English (India)</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Runtime Status Banner -->
+    <section class="status-banner" aria-live="polite">
+      <span class="badge badge-ok">🔊 Browser Web Speech Ready (Rs. 0)</span>
+      <span class="badge badge-info">🔑 Cloud AI Key: Not Set (Safe Local Mode)</span>
+    </section>
+
+    <!-- Step 1-3: Home Voice-First Card -->
+    <section class="card card-voice" id="voiceHome">
+      <p class="hero-marathi">Bola — Tap karun bola</p>
+      <p class="sample-quote">"Mala 2 ekar jamin aahe, 2 mula aahet, mala konti yojana milel?"</p>
+
+      <button id="micBtn" class="mic" type="button" aria-label="Bola - Tap karun bola">
+        <span class="mic-icon">🎤</span>
+        <span class="mic-label" id="micLabel">BOLA</span>
+      </button>
+
+      <!-- Live Listening Wave Animation -->
+      <div id="waveBox" class="wave-box" hidden aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <div id="status" class="voice-status" aria-live="polite">
+        Mic dabun Marathi kinwa Hindi madhe bola...
+      </div>
+
+      <div id="heard" class="heard-box" hidden></div>
+
+      <!-- Quick Voice Flow Demo Chips (if noisy/mic blocked) -->
+      <div class="sample-chips">
+        <span class="chips-label">⚡ Demo / No-Mic Quick Voice Test:</span>
+        <button type="button" class="chip" data-sample="Mala 2 ekar jamin aahe, 2 mula aahet, mala konti yojana milel?">
+          👨‍🌾 "2 ekar jamin, 2 mula"
+        </button>
+        <button type="button" class="chip" data-sample="Mi mahila aahe, majha ghar kachcha aahe, utpanna 8000">
+          👩 "Mahila, kachcha ghar"
+        </button>
+        <button type="button" class="chip" data-sample="Mere paas 2 acre hai, mala PM Kisan yojana pahije">
+          🗣️ "Mere paas 2 acre hai"
+        </button>
+      </div>
+    </section>
+
+    <!-- Step 4-5: Confirmation Card (Anti-Mishearing Safety) -->
+    <section class="card card-confirm" id="confirmCard" hidden aria-live="polite">
+      <h2>🤔 Barobar Aahe Ka? (Confirm Kara)</h2>
+      <p id="confirmQuestion" class="confirm-text"></p>
+      <p class="muted" id="confirmHint">Bola: <strong>"Ho, barobar aahe"</strong> kinwa <strong>"Nahi, chukla"</strong></p>
+      <div class="confirm-actions">
+        <button id="confirmYesBtn" class="btn btn-green" type="button">
+          ✅ Ho, Barobar Aahe
+        </button>
+        <button id="confirmNoBtn" class="btn btn-red" type="button">
+          ❌ Nahi, Chukla (Parat Bola)
+        </button>
+      </div>
+    </section>
+
+    <!-- Step 6: Matched Scheme Cards -->
+    <section id="results" aria-live="polite"></section>
+
+    <!-- Step 7a: Checklist Confirmation Prompt -->
+    <section class="card card-confirm" id="askChecklistCard" hidden aria-live="polite">
+      <h2>📋 Tumhala Checklist Banvu Ka?</h2>
+      <p class="muted">Bola <strong>"Ho"</strong> kinwa khalcha button daba — sarva kagazpatranchi yadi tayar hoil.</p>
+      <div class="confirm-actions">
+        <button id="checklistYesBtn" class="btn btn-green" type="button">
+          ✅ Ho, Checklist Banva
+        </button>
+        <button id="checklistNoBtn" class="btn btn-yellow" type="button">
+          Nako, Rahu De
+        </button>
+      </div>
+    </section>
+
+    <!-- Step 7b: Document Checklist with Big Green Ticks -->
+    <section class="card card-checklist" id="checklistCard" hidden aria-live="polite">
+      <div class="checklist-header">
+        <h2>📋 Tumchi Document Checklist</h2>
+        <span id="checklistProgress" class="progress-pill">0 / 0 Tayar</span>
+      </div>
+      <p class="muted">Talathi office la ekach trip madhe kam purna karnyasathi he kagaz sobat gheun jaa:</p>
+      <div id="checklist"></div>
+      <button id="speakChecklistBtn" class="btn btn-green" type="button">
+        🔊 Mala Aikva (Checklist)
+      </button>
+      <div class="warning-box">
+        ⚠️ <strong>Mahatvachi Suchana:</strong> Kripaya Talathi office madhe ekda confirm kara. Yojana Dost fakta mahiti ani margadarshan dete; paisa kinwa manzuri sarkar kadun milte.
+      </div>
+    </section>
+
+    <!-- Collapsible Manual Fallback (Only if user cannot speak) -->
+    <details class="card fallback-details">
+      <summary>✍️ Bolta yet nasel tar ithe click karun nivda (Manual Mode)</summary>
+      <div class="fallback-body">
+        <div class="form-grid">
+          <div class="field">
+            <label for="land">Jamin / Sheti (Ekar):</label>
+            <select id="land">
+              <option value="0">0 Ekar (Bhumihin)</option>
+              <option value="1">1 Ekar</option>
+              <option value="2" selected>2 Ekar</option>
+              <option value="5">5 Ekar</option>
+              <option value="10">10+ Ekar</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="kids">Mule (Children):</label>
+            <select id="kids">
+              <option value="0">0 Mule</option>
+              <option value="1">1 Mulga / Mulgi</option>
+              <option value="2" selected>2 Mule</option>
+              <option value="3">3+ Mule</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="income">Mahina Utpanna (Rs):</label>
+            <select id="income">
+              <option value="5000">Rs. 5,000 peksha kami</option>
+              <option value="12000" selected>Rs. 5,000 - 15,000</option>
+              <option value="25000">Rs. 15,000+</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="profileType">Kutumb Prakar:</label>
+            <select id="profileType">
+              <option value="farmer" selected>Shetkari (Farmer)</option>
+              <option value="woman">Mahila / Aai (Mother)</option>
+              <option value="housing">Ghar Nahi (Housing)</option>
+            </select>
+          </div>
+        </div>
+        <button id="manualCheckBtn" class="btn btn-green" type="button">
+          ✅ Yojana Bagha
+        </button>
+      </div>
+    </details>
+  </main>
+
+  <footer class="app-footer">
+    <p><strong>Yojana Dost</strong> — Parner Taluka, Maharashtra | Voice-First Prototype</p>
+    <p>Kripaya Talathi office madhe ekda confirm kara • Source: Govt Scheme Guidelines (Updated Nov 2026)</p>
+  </footer>
+
+  <script src="schemes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
