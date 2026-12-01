@@ -1,0 +1,407 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 3303 >>
+stream
+1.000 0.992 0.968 rg
+0.0 0.0 842.0 595.0 re
+f
+0.106 0.478 0.239 rg
+0.0 585.0 842.0 10.0 re
+f
+BT /F2 12 Tf 0.106 0.478 0.239 rg 1 0 0 1 42.0 557.0 Tm (YOJANA DOST  |  Bolun Bagha, Yojana Milva) Tj ET
+1.000 0.953 0.878 rg
+610.0 549.0 190.0 24.0 re
+f
+BT /F2 11 Tf 0.937 0.424 0.000 rg 1 0 0 1 622.0 557.0 Tm (Slide 1/5 - Problem & Solution) Tj ET
+0.880 0.900 0.920 rg
+42.0 542.0 758.0 1.0 re
+f
+BT /F2 24 Tf 0.078 0.361 0.176 rg 1 0 0 1 42.0 507.0 Tm (Voice-First Welfare Scheme Discovery for Rural Citizens) Tj ET
+BT /F1 13 Tf 0.350 0.390 0.450 rg 1 0 0 1 42.0 481.0 Tm (Helping families find eligible government schemes and required documents in 30 seconds by speaking Marathi.) Tj ET
+0.880 0.900 0.920 rg
+42.0 44.0 758.0 1.0 re
+f
+BT /F1 10 Tf 0.450 0.480 0.520 rg 1 0 0 1 42.0 23.0 Tm (Team: Vaibhavi Naik & Raj Singh  |  State: Maharashtra) Tj ET
+BT /F1 10 Tf 0.450 0.480 0.520 rg 1 0 0 1 560.0 23.0 Tm (Zero API Keys  |  Browser Web Speech + Docker) Tj ET
+1.000 1.000 1.000 rg
+0.870 0.890 0.910 RG
+1 w
+42.0 69.0 366.0 388.0 re
+B
+0.937 0.424 0.000 rg
+42.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 62.0 427.0 Tm (The Problem) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 399.0 Tm (- Rural families and small farmers do not know) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 380.0 Tm (  which central or Maharashtra schemes they) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 361.0 Tm (  qualify for.) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 336.0 Tm (- Government portals are text-heavy,) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 317.0 Tm (  scattered, and hard for low-literacy or) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 298.0 Tm (  first-time smartphone users.) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 273.0 Tm (- Citizens pay Rs. 300-500 to middlemen) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 254.0 Tm (  \(dalals\) and make 3+ wasted trips to Talathi) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 235.0 Tm (  or Gram Panchayat offices due to missing) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 216.0 Tm (  papers.) Tj ET
+0.960 0.985 0.965 rg
+0.870 0.890 0.910 RG
+1 w
+434.0 69.0 366.0 388.0 re
+B
+0.106 0.478 0.239 rg
+434.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 454.0 427.0 Tm (Our Solution: Yojana Dost) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 399.0 Tm (- SPEAK: Citizen taps one large Mic button and) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 380.0 Tm (  speaks naturally in Marathi \(e.g., 'Mala 2) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 361.0 Tm (  ekar jamin aahe, 2 mula aahet'\).) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 336.0 Tm (- MATCH & LISTEN: Deterministic engine matches) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 317.0 Tm (  eligible schemes in milliseconds and speaks) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 298.0 Tm (  benefits aloud.) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 273.0 Tm (- ACT: Builds an interactive Document) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 254.0 Tm (  Checklist \(Aadhaar, 7/12, Ration Card\) with) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 235.0 Tm (  exact Parner office timings.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3728 >>
+stream
+1.000 0.992 0.968 rg
+0.0 0.0 842.0 595.0 re
+f
+0.106 0.478 0.239 rg
+0.0 585.0 842.0 10.0 re
+f
+BT /F2 12 Tf 0.106 0.478 0.239 rg 1 0 0 1 42.0 557.0 Tm (YOJANA DOST  |  Bolun Bagha, Yojana Milva) Tj ET
+1.000 0.953 0.878 rg
+610.0 549.0 190.0 24.0 re
+f
+BT /F2 11 Tf 0.937 0.424 0.000 rg 1 0 0 1 622.0 557.0 Tm (Slide 2/5 - Target Users) Tj ET
+0.880 0.900 0.920 rg
+42.0 542.0 758.0 1.0 re
+f
+BT /F2 24 Tf 0.078 0.361 0.176 rg 1 0 0 1 42.0 507.0 Tm (Who It Is For: Users & Market Opportunity) Tj ET
+BT /F1 13 Tf 0.350 0.390 0.450 rg 1 0 0 1 42.0 481.0 Tm (Built for voice-first rural households, starting with Parner Taluka and scaling across Maharashtra.) Tj ET
+0.880 0.900 0.920 rg
+42.0 44.0 758.0 1.0 re
+f
+BT /F1 10 Tf 0.450 0.480 0.520 rg 1 0 0 1 42.0 23.0 Tm (Team: Vaibhavi Naik & Raj Singh  |  State: Maharashtra) Tj ET
+BT /F1 10 Tf 0.450 0.480 0.520 rg 1 0 0 1 560.0 23.0 Tm (Zero API Keys  |  Browser Web Speech + Docker) Tj ET
+0.960 0.985 0.965 rg
+0.870 0.890 0.910 RG
+1 w
+42.0 69.0 240.0 388.0 re
+B
+0.106 0.478 0.239 rg
+42.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 62.0 427.0 Tm (Primary Users) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 399.0 Tm (- Small & marginal farmers \(PM) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 381.0 Tm (  Kisan, Namo Shetkari\).) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 357.0 Tm (- Rural women & homemakers) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 339.0 Tm (  \(Majhi Ladki Bahin\).) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 315.0 Tm (- Low-income families needing) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 297.0 Tm (  housing, ration, healthcare,) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 279.0 Tm (  and girls' education) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 261.0 Tm (  scholarships.) Tj ET
+1.000 1.000 1.000 rg
+0.870 0.890 0.910 RG
+1 w
+301.0 69.0 240.0 388.0 re
+B
+0.937 0.424 0.000 rg
+301.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 321.0 427.0 Tm (Pilot: Parner Taluka) Tj ET
+BT /F2 19 Tf 0.106 0.478 0.239 rg 1 0 0 1 321.0 397.0 Tm (1,00,000+ Citizens) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 363.0 Tm (- ~40,000 eligible rural) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 345.0 Tm (  families in Parner Taluka) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 327.0 Tm (  \(Ahilyanagar, Maharashtra\).) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 303.0 Tm (- Initial Phase 1 focus: 5) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 285.0 Tm (  villages reaching 2,000) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 267.0 Tm (  families directly via) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 249.0 Tm (  Anganwadis.) Tj ET
+0.960 0.985 0.965 rg
+0.870 0.890 0.910 RG
+1 w
+560.0 69.0 240.0 388.0 re
+B
+0.106 0.478 0.239 rg
+560.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 580.0 427.0 Tm (Scale Potential) Tj ET
+BT /F2 19 Tf 0.106 0.478 0.239 rg 1 0 0 1 580.0 397.0 Tm (6 Crore+ Rural Pop.) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 363.0 Tm (- 350+ talukas across) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 345.0 Tm (  Maharashtra with identical) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 327.0 Tm (  Talathi & Gram Panchayat) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 309.0 Tm (  workflows.) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 285.0 Tm (- Expandable to Hindi and) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 267.0 Tm (  regional languages across) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 249.0 Tm (  600,000+ Indian villages.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 3906 >>
+stream
+1.000 0.992 0.968 rg
+0.0 0.0 842.0 595.0 re
+f
+0.106 0.478 0.239 rg
+0.0 585.0 842.0 10.0 re
+f
+BT /F2 12 Tf 0.106 0.478 0.239 rg 1 0 0 1 42.0 557.0 Tm (YOJANA DOST  |  Bolun Bagha, Yojana Milva) Tj ET
+1.000 0.953 0.878 rg
+610.0 549.0 190.0 24.0 re
+f
+BT /F2 11 Tf 0.937 0.424 0.000 rg 1 0 0 1 622.0 557.0 Tm (Slide 3/5 - Product Demo) Tj ET
+0.880 0.900 0.920 rg
+42.0 542.0 758.0 1.0 re
+f
+BT /F2 24 Tf 0.078 0.361 0.176 rg 1 0 0 1 42.0 507.0 Tm (How Yojana Dost Works in 3 Simple Steps) Tj ET
+BT /F1 13 Tf 0.350 0.390 0.450 rg 1 0 0 1 42.0 481.0 Tm (Live working prototype covering 8 major welfare schemes with zero API keys.) Tj ET
+0.880 0.900 0.920 rg
+42.0 44.0 758.0 1.0 re
+f
+BT /F1 10 Tf 0.450 0.480 0.520 rg 1 0 0 1 42.0 23.0 Tm (Team: Vaibhavi Naik & Raj Singh  |  State: Maharashtra) Tj ET
+BT /F1 10 Tf 0.450 0.480 0.520 rg 1 0 0 1 560.0 23.0 Tm (Zero API Keys  |  Browser Web Speech + Docker) Tj ET
+1.000 1.000 1.000 rg
+0.870 0.890 0.910 RG
+1 w
+42.0 69.0 240.0 388.0 re
+B
+0.937 0.424 0.000 rg
+42.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 62.0 427.0 Tm (1. Voice Input) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 399.0 Tm (- Large red Mic button) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 381.0 Tm (  captures Marathi \(mr-IN\),) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 363.0 Tm (  Hindi \(hi-IN\), or English) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 345.0 Tm (  \(en-IN\).) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 321.0 Tm (- Parses land acres, children) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 303.0 Tm (  count, income, housing, and) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 285.0 Tm (  ration keywords.) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 261.0 Tm (- One-tap sample chips and) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 243.0 Tm (  manual dropdowns also) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 225.0 Tm (  included.) Tj ET
+0.960 0.985 0.965 rg
+0.870 0.890 0.910 RG
+1 w
+301.0 69.0 240.0 388.0 re
+B
+0.106 0.478 0.239 rg
+301.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 321.0 427.0 Tm (2. Scheme Matcher) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 399.0 Tm (- Evaluates 8 key schemes: PM) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 381.0 Tm (  Kisan, Namo Shetkari, Ladki) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 363.0 Tm (  Bahin, Lek Ladki, Savitribai) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 345.0 Tm (  Phule Scholarship, PMAY-) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 327.0 Tm (  Ghar, Annapurna Ration, and) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 309.0 Tm (  MJPJAY Health.) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 285.0 Tm (- Displays rupee benefit and) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 267.0 Tm (  step-by-step action.) Tj ET
+1.000 1.000 1.000 rg
+0.870 0.890 0.910 RG
+1 w
+560.0 69.0 240.0 388.0 re
+B
+0.937 0.424 0.000 rg
+560.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 580.0 427.0 Tm (3. Audio & Checklist) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 399.0 Tm (- Text-to-Speech reads matched) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 381.0 Tm (  schemes and documents aloud.) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 357.0 Tm (- Auto-generates a saved) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 339.0 Tm (  Document Checklist \(Aadhaar,) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 321.0 Tm (  7/12, Ration Card,) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 303.0 Tm (  Passbook\).) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 279.0 Tm (- Shows exact Talathi /) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 261.0 Tm (  Anganwadi office and hours.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 3211 >>
+stream
+1.000 0.992 0.968 rg
+0.0 0.0 842.0 595.0 re
+f
+0.106 0.478 0.239 rg
+0.0 585.0 842.0 10.0 re
+f
+BT /F2 12 Tf 0.106 0.478 0.239 rg 1 0 0 1 42.0 557.0 Tm (YOJANA DOST  |  Bolun Bagha, Yojana Milva) Tj ET
+1.000 0.953 0.878 rg
+610.0 549.0 190.0 24.0 re
+f
+BT /F2 11 Tf 0.937 0.424 0.000 rg 1 0 0 1 622.0 557.0 Tm (Slide 4/5 - Dependencies) Tj ET
+0.880 0.900 0.920 rg
+42.0 542.0 758.0 1.0 re
+f
+BT /F2 24 Tf 0.078 0.361 0.176 rg 1 0 0 1 42.0 507.0 Tm (What It Depends On & Fallback Resilience) Tj ET
+BT /F1 13 Tf 0.350 0.390 0.450 rg 1 0 0 1 42.0 481.0 Tm (Engineered for Rs. 0 operating cost and zero single-point API failures.) Tj ET
+0.880 0.900 0.920 rg
+42.0 44.0 758.0 1.0 re
+f
+BT /F1 10 Tf 0.450 0.480 0.520 rg 1 0 0 1 42.0 23.0 Tm (Team: Vaibhavi Naik & Raj Singh  |  State: Maharashtra) Tj ET
+BT /F1 10 Tf 0.450 0.480 0.520 rg 1 0 0 1 560.0 23.0 Tm (Zero API Keys  |  Browser Web Speech + Docker) Tj ET
+0.960 0.985 0.965 rg
+0.870 0.890 0.910 RG
+1 w
+42.0 69.0 366.0 388.0 re
+B
+0.106 0.478 0.239 rg
+42.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 62.0 427.0 Tm (Dependencies & Cost \(Rs. 0\)) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 399.0 Tm (- Voice Tools: Browser-native Web Speech API) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 380.0 Tm (  \(SpeechRecognition + speechSynthesis\) built) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 361.0 Tm (  into Chrome & Android.) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 336.0 Tm (- Logic Engine: Local deterministic JavaScript) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 317.0 Tm (  rules \(schemes.js\) - zero LLM tokens or paid) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 298.0 Tm (  cloud keys.) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 273.0 Tm (- Hosting: Static nginx:alpine container) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 254.0 Tm (  \(Docker Compose on port 3000\), runs cleanly) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 62.0 235.0 Tm (  without .env secrets.) Tj ET
+1.000 1.000 1.000 rg
+0.870 0.890 0.910 RG
+1 w
+434.0 69.0 366.0 388.0 re
+B
+0.937 0.424 0.000 rg
+434.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 454.0 427.0 Tm (If Services Stop or Get Costly) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 399.0 Tm (- Voice API Unavailable / Noisy Environment:) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 380.0 Tm (  Users instantly use the Manual Dropdown) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 361.0 Tm (  Selector or One-Tap Sample Chips -> 100% of) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 342.0 Tm (  matching and checklists stay operational.) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 317.0 Tm (- Future Cloud AI / Bhashini API Cost Spike:) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 298.0 Tm (  App automatically falls back to free Browser) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 279.0 Tm (  Web Speech + local rules with zero downtime.) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 254.0 Tm (- Zero Vendor Lock-in: Runs offline or on any) Tj ET
+BT /F1 13 Tf 0.200 0.240 0.300 rg 1 0 0 1 454.0 235.0 Tm (  basic web host.) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 3646 >>
+stream
+1.000 0.992 0.968 rg
+0.0 0.0 842.0 595.0 re
+f
+0.106 0.478 0.239 rg
+0.0 585.0 842.0 10.0 re
+f
+BT /F2 12 Tf 0.106 0.478 0.239 rg 1 0 0 1 42.0 557.0 Tm (YOJANA DOST  |  Bolun Bagha, Yojana Milva) Tj ET
+1.000 0.953 0.878 rg
+610.0 549.0 190.0 24.0 re
+f
+BT /F2 11 Tf 0.937 0.424 0.000 rg 1 0 0 1 622.0 557.0 Tm (Slide 5/5 - Launch Plan) Tj ET
+0.880 0.900 0.920 rg
+42.0 542.0 758.0 1.0 re
+f
+BT /F2 24 Tf 0.078 0.361 0.176 rg 1 0 0 1 42.0 507.0 Tm (Go-To-Market: Reaching First 2,000+ Families) Tj ET
+BT /F1 13 Tf 0.350 0.390 0.450 rg 1 0 0 1 42.0 481.0 Tm (Grassroots adoption via Anganwadis, Gram Panchayats, WhatsApp, and Talathi offices.) Tj ET
+0.880 0.900 0.920 rg
+42.0 44.0 758.0 1.0 re
+f
+BT /F1 10 Tf 0.450 0.480 0.520 rg 1 0 0 1 42.0 23.0 Tm (Team: Vaibhavi Naik & Raj Singh  |  State: Maharashtra) Tj ET
+BT /F1 10 Tf 0.450 0.480 0.520 rg 1 0 0 1 560.0 23.0 Tm (Zero API Keys  |  Browser Web Speech + Docker) Tj ET
+1.000 1.000 1.000 rg
+0.870 0.890 0.910 RG
+1 w
+42.0 69.0 240.0 388.0 re
+B
+0.937 0.424 0.000 rg
+42.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 62.0 427.0 Tm (Months 1-3: 5 Villages) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 399.0 Tm (- Demo at 5 Gram Panchayats &) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 381.0 Tm (  Anganwadis in Parner Taluka.) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 357.0 Tm (- Track 500 voice questions in) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 339.0 Tm (  Month 1 and 200 completed) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 321.0 Tm (  forms in 3 months.) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 297.0 Tm (- Target: 2,000 families) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 60.0 279.0 Tm (  helped.) Tj ET
+0.960 0.985 0.965 rg
+0.870 0.890 0.910 RG
+1 w
+301.0 69.0 240.0 388.0 re
+B
+0.106 0.478 0.239 rg
+301.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 321.0 427.0 Tm (Success Signals & Trust) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 399.0 Tm (- Trips Saved: Cut office) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 381.0 Tm (  visits from 3 trips to 1) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 363.0 Tm (  trip using full checklists.) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 339.0 Tm (- Repeat Usage: Citizens) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 321.0 Tm (  return for a 2nd scheme.) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 297.0 Tm (- Risk Guard: Always confirm) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 279.0 Tm (  input + 'Kripaya Talathi) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 261.0 Tm (  office madhe ekda confirm) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 321.0 243.0 Tm (  kara'.) Tj ET
+1.000 1.000 1.000 rg
+0.870 0.890 0.910 RG
+1 w
+560.0 69.0 240.0 388.0 re
+B
+0.937 0.424 0.000 rg
+560.0 69.0 6.0 388.0 re
+f
+BT /F2 16 Tf 0.080 0.110 0.160 rg 1 0 0 1 580.0 427.0 Tm (Year 1: Taluka Scale) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 399.0 Tm (- Partner with Anganwadi) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 381.0 Tm (  Sevikas, Gram Sevaks, and) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 363.0 Tm (  WhatsApp village groups.) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 339.0 Tm (- Reach 10,000 families in) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 321.0 Tm (  Year 1 and scale to 40,000) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 303.0 Tm (  families across Parner) Tj ET
+BT /F1 12.5 Tf 0.200 0.240 0.300 rg 1 0 0 1 580.0 285.0 Tm (  Taluka.) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000142 00000 n 
+0000000212 00000 n 
+0000000287 00000 n 
+0000003642 00000 n 
+0000003778 00000 n 
+0000007558 00000 n 
+0000007694 00000 n 
+0000011652 00000 n 
+0000011789 00000 n 
+0000015053 00000 n 
+0000015191 00000 n 
+0000018890 00000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+19028
+%%EOF

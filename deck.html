@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Yojana Dost — Pitch Deck</title>
+  <style>
+    @page {
+      size: 1280px 720px;
+      margin: 0;
+    }
+    * {
+      box-sizing: border-box;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      color: #1f2937;
+      background: #ffffff;
+    }
+    .slide {
+      width: 1280px;
+      height: 720px;
+      padding: 52px 64px;
+      page-break-after: always;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #fffdf7;
+      border-top: 12px solid #1b7a3d;
+    }
+    .slide:last-child {
+      page-break-after: auto;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 14px;
+    }
+    .brand-tag {
+      font-size: 18px;
+      font-weight: 700;
+      color: #1b7a3d;
+    }
+    .slide-num {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ef6c00;
+      background: #fff3e0;
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    h1 {
+      font-size: 46px;
+      margin: 14px 0 8px;
+      color: #145c2d;
+      line-height: 1.15;
+    }
+    h2 {
+      font-size: 36px;
+      margin: 10px 0 18px;
+      color: #145c2d;
+    }
+    .tagline {
+      font-size: 22px;
+      color: #4b5563;
+      margin: 0 0 26px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      flex: 1;
+      align-content: start;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      flex: 1;
+      align-content: start;
+    }
+    .box {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-left: 7px solid #ef6c00;
+      border-radius: 14px;
+      padding: 24px 26px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+    .box-green {
+      border-left-color: #1b7a3d;
+      background: #f6fbf7;
+    }
+    .box h3 {
+      margin: 0 0 12px;
+      font-size: 24px;
+      color: #111827;
+    }
+    .box p,
+    .box li {
+      font-size: 19px;
+      line-height: 1.5;
+      color: #374151;
+      margin: 8px 0;
+    }
+    ul {
+      padding-left: 22px;
+      margin: 8px 0 0;
+    }
+    .metric {
+      font-size: 40px;
+      font-weight: 800;
+      color: #1b7a3d;
+      margin: 6px 0;
+    }
+    .footer-bar {
+      display: flex;
+      justify-content: space-between;
+      font-size: 15px;
+      color: #6b7280;
+      border-top: 1px solid #e5e7eb;
+      padding-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <!-- SLIDE 1: Title, Problem & Solution -->
+  <section class="slide">
+    <div>
+      <div class="top-bar">
+        <span class="brand-tag">YOJANA DOST — Bolun Bagha, Yojana Milva</span>
+        <span class="slide-num">Slide 1 / 5 • Problem &amp; Solution</span>
+      </div>
+      <h1>Voice-First Government Scheme Discovery for Rural India</h1>
+      <p class="tagline">Helping rural citizens find eligible welfare schemes and required documents in 30 seconds by speaking in Marathi.</p>
+
+      <div class="grid-2">
+        <div class="box">
+          <h3>The Problem</h3>
+          <ul>
+            <li>Rural families and farmers do not know which central or state schemes they qualify for.</li>
+            <li>Portals are text-heavy and hard to navigate for first-time smartphone users.</li>
+            <li>Citizens pay Rs. 300–500 to middlemen (dalals) and waste 3+ trips to Talathi or Gram Panchayat offices due to missing papers.</li>
+          </ul>
+        </div>
+        <div class="box box-green">
+          <h3>Our Solution: Yojana Dost</h3>
+          <ul>
+            <li><strong>Speak:</strong> Citizen taps one large Mic button and speaks naturally (e.g., "Mala 2 ekar jamin aahe, 2 mula aahet").</li>
+            <li><strong>Match &amp; Listen:</strong> App matches eligible schemes instantly and speaks back benefits aloud in Marathi.</li>
+            <li><strong>Act:</strong> Shows exact document checklist, Talathi/Anganwadi office location, and next steps.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>Team: Vaibhavi Naik &amp; Raj Singh | State: Maharashtra</span>
+      <span>Zero API Keys Required • Browser Web Speech Prototype</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 2: Who It Is For -->
+  <section class="slide">
+    <div>
+      <div class="top-bar">
+        <span class="brand-tag">YOJANA DOST</span>
+        <span class="slide-num">Slide 2 / 5 • Target Users &amp; Scale</span>
+      </div>
+      <h2>Who It Is For: Target Users &amp; Market Size</h2>
+
+      <div class="grid-3">
+        <div class="box box-green">
+          <h3>Target Users</h3>
+          <ul>
+            <li>Small and marginal farmers (PM Kisan, Namo Shetkari).</li>
+            <li>Rural women &amp; homemakers (Majhi Ladki Bahin Yojana).</li>
+            <li>Low-income families needing housing, ration, healthcare, and girls' education scholarships.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Pilot Beachhead: Parner</h3>
+          <div class="metric">1,00,000+</div>
+          <p>Residents in Parner Taluka (Ahilyanagar, Maharashtra), covering <strong>~40,000 eligible families</strong>.</p>
+          <p><strong>Initial Rollout:</strong> First 5 villages reaching <strong>2,000 families</strong> directly.</p>
+        </div>
+        <div class="box box-green">
+          <h3>Expansion Potential</h3>
+          <div class="metric">6 Crore+</div>
+          <p>Rural citizens across 350+ talukas in Maharashtra alone.</p>
+          <p>Easily adaptable to Hindi and regional languages across 600,000+ villages in India.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>Designed for low-literacy &amp; voice-first mobile users</span>
+      <span>Parner Taluka -> Maharashtra -> Pan-India</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 3: Product Workflow & Prototype -->
+  <section class="slide">
+    <div>
+      <div class="top-bar">
+        <span class="brand-tag">YOJANA DOST</span>
+        <span class="slide-num">Slide 3 / 5 • Working Prototype</span>
+      </div>
+      <h2>How Yojana Dost Works in 3 Simple Steps</h2>
+
+      <div class="grid-3">
+        <div class="box">
+          <h3>1. Speak in Marathi</h3>
+          <p>User taps the giant red Mic button and speaks their land size, children count, and monthly income.</p>
+          <p>Supports Marathi (<code>mr-IN</code>), Hindi (<code>hi-IN</code>), and English (<code>en-IN</code>) plus one-tap sample chips.</p>
+        </div>
+        <div class="box box-green">
+          <h3>2. Instant Eligibility Match</h3>
+          <p>Local rule engine evaluates 8 core welfare schemes:</p>
+          <ul>
+            <li>PM Kisan &amp; Namo Shetkari</li>
+            <li>Majhi Ladki Bahin &amp; Lek Ladki</li>
+            <li>PMAY-Gramin, Ration, Scholarship, Jan Arogya</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>3. Audio + Checklist</h3>
+          <p>Speaks scheme benefits aloud using Text-to-Speech.</p>
+          <p>Builds a deduplicated, saved <strong>Document Checklist</strong> (Aadhaar, 7/12 Saat Baara, Ration Card, Passbook) with Parner office timings.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>Containerized with Docker (nginx:alpine on Port 3000)</span>
+      <span>Works offline-first with zero backend database required</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 4: Dependencies, Cost & Resilience -->
+  <section class="slide">
+    <div>
+      <div class="top-bar">
+        <span class="brand-tag">YOJANA DOST</span>
+        <span class="slide-num">Slide 4 / 5 • Dependencies &amp; Fallbacks</span>
+      </div>
+      <h2>What It Depends On &amp; Failure Resilience</h2>
+
+      <div class="grid-2">
+        <div class="box box-green">
+          <h3>Current Dependencies (Zero Cost)</h3>
+          <ul>
+            <li><strong>Voice Input &amp; Output:</strong> Browser Web Speech API (<code>SpeechRecognition</code> and <code>speechSynthesis</code>) built into Chrome/Android.</li>
+            <li><strong>Eligibility Engine:</strong> Deterministic JavaScript rule matching (<code>schemes.js</code>) — no LLM API calls needed.</li>
+            <li><strong>API Keys Required:</strong> None. Running cost = <strong>Rs. 0</strong>.</li>
+            <li><strong>Deployment:</strong> Standard Docker container (<code>docker compose up --build</code>).</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>What If Dependencies Stop or Get Costly?</h3>
+          <ul>
+            <li><strong>If Voice API fails / browser lacks mic / noisy village:</strong> User seamlessly switches to our <strong>Manual Dropdown Selector</strong> + <strong>One-Tap Sample Mode</strong> — 100% of scheme results and checklists still work.</li>
+            <li><strong>If future Cloud AI / Bhashini API gets costly or hits rate limits:</strong> App automatically falls back to free Browser Web Speech API + deterministic rules with zero downtime.</li>
+            <li><strong>Zero vendor lock-in:</strong> Pure static web bundle runs on any low-cost server or offline kiosk.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>Resilient by design: Voice-first with full manual &amp; offline fallback</span>
+      <span>No OpenAI / Google paid API keys required</span>
+    </div>
+  </section>
+
+  <!-- SLIDE 5: Launch Plan -->
+  <section class="slide">
+    <div>
+      <div class="top-bar">
+        <span class="brand-tag">YOJANA DOST</span>
+        <span class="slide-num">Slide 5 / 5 • Launch &amp; Growth Plan</span>
+      </div>
+      <h2>Launch Plan: Reaching Our First 2,000+ Families</h2>
+
+      <div class="grid-3">
+        <div class="box">
+          <h3>Phase 1: Weeks 1–2</h3>
+          <p><strong>5-Village Ground Pilot (Parner)</strong></p>
+          <ul>
+            <li>Demonstrate at 5 Gram Panchayats and Anganwadi Kendras.</li>
+            <li>Test with 50+ farmers &amp; women to refine rural Marathi dialect keywords.</li>
+            <li>Target: 300+ families onboarded.</li>
+          </ul>
+        </div>
+        <div class="box box-green">
+          <h3>Phase 2: Month 1</h3>
+          <p><strong>Community &amp; WhatsApp Loop</strong></p>
+          <ul>
+            <li>Share mobile web link in village WhatsApp groups and Maha-e-Seva / CSC centers.</li>
+            <li>Train Anganwadi Sevikas and Gram Sevaks as local voice champions.</li>
+            <li>Target: 2,000 families across 5–10 villages.</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Phase 3: Months 2–3</h3>
+          <p><strong>Talathi &amp; Taluka Scale</strong></p>
+          <ul>
+            <li>Verify document checklists directly with Talathi &amp; BDO offices to reduce rejection rates.</li>
+            <li>Expand across all 40,000 families in Parner Taluka and nearby districts.</li>
+            <li>Add audio PDF/WhatsApp checklist sharing.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>Team: Vaibhavi Naik &amp; Raj Singh</span>
+      <span>Thank You — Yojana Dost</span>
+    </div>
+  </section>
+</body>
+</html>
